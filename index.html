@@ -40,6 +40,17 @@
     />
 
     <link href="assets/css/main.css" rel="stylesheet" />
+
+    <style>
+      .navmenu ul a.active,
+      .navmenu ul a:hover {
+        color: var(--accent-color, #1387c1) !important;
+      }
+      .navmenu ul a {
+        color: var(--default-color);
+        transition: color 0.3s;
+      }
+    </style>
   </head>
 
   <body class="index-page">
@@ -51,22 +62,15 @@
       <div
         class="container position-relative d-flex align-items-center justify-content-between"
       >
-        <!-- <a
-          href="index.html"
-          class="logo d-flex align-items-center me-auto me-xl-0"
-        >
-          <h1 class="sitename">Abdellateef Eid</h1>
-        </a> -->
-
         <nav id="navmenu" class="navmenu">
           <ul>
-            <li><a href="#hero" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#hero" class="scrollto">Home</a></li>
+            <li><a href="#about" class="scrollto">About</a></li>
+            <li><a href="#projects" class="scrollto">Projects</a></li>
+            <li><a href="#education" class="scrollto">Education</a></li>
+            <li><a href="#skills" class="scrollto">Skills</a></li>
+            <li><a href="#services" class="scrollto">Services</a></li>
+            <li><a href="#contact" class="scrollto">Contact</a></li>
           </ul>
           <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
@@ -108,7 +112,7 @@
                 </h2>
                 <p data-aos="fade-up" data-aos-delay="400">
                   I build robust web applications using the latest Microsoft
-                  technologies ASP.NET and Angular.
+                  technologies ASP.NET Core and Angular.
                 </p>
 
                 <div
@@ -119,12 +123,13 @@
                   <!-- <li><a href="#portfolio">Portfolio</a></li> -->
 
                   <a href="#projects" class="btn btn-primary">View My Work</a>
-                  <a
+                  <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                  <!-- <a
                     href="https://www.linkedin.com/in/abdellateef/"
                     target="_blank"
                     class="btn btn-outline"
                     >LinkedIn</a
-                  >
+                  > -->
                 </div>
                 <div
                   class="social-links"
@@ -132,8 +137,14 @@
                   data-aos-delay="600"
                 >
                   <!-- <a href="#"><i class="bi bi-twitter"></i></a> -->
-                  <a href="#"><i class="bi bi-envelope"></i></a>
-                  <a href="#"><i class="bi bi-telephone"></i></a>
+                  <!-- <a href="#"><i class="bi bi-envelope"></i></a>
+                  <a href="#"><i class="bi bi-telephone"></i></a> -->
+                  <a
+                    href="https://www.linkedin.com/in/abdellateef-eid"
+                    target="_blank"
+                    class="linkedin"
+                    ><i class="bi bi-linkedin"></i
+                  ></a>
                   <a href="https://github.com/abdellateefEid" target="_blank"
                     ><i class="bi bi-github"></i
                   ></a>
@@ -197,12 +208,12 @@
               <div class="intro-content">
                 <span class="eyebrow">Hello</span>
                 <h2 class="headline">
-                  I am Abdellateef, a passionate Web Developer dedicated to
-                  building seamless and sustainable digital experiences.
+                  Passionate Web Developer dedicated to building seamless and
+                  sustainable digital experiences.
                 </h2>
                 <p class="lead">
                   Experienced in developing comprehensive web applications using
-                  ASP.NET Core MVC and Angular, focusing on code quality and
+                  ASP.NET Core (MVC, Web API) and Angular, focusing on code quality and
                   high performance. I am always looking for new challenges that
                   push me to learn and apply the latest technologies.
                 </p>
@@ -228,75 +239,6 @@
                   class="img-fluid profile-photo"
                 />
               </figure>
-            </div>
-          </div>
-          <div class="row fun-facts-section mb-5">
-            <div
-              class="col-lg-3 col-md-6 d-flex align-items-center"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <div class="counter-box">
-                <i class="bi bi-emoji-smile"></i>
-                <span
-                  data-purecounter-start="0"
-                  data-purecounter-end="232"
-                  data-purecounter-duration="1"
-                  class="purecounter"
-                ></span>
-                <p>Happy Clients</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-flex align-items-center"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="counter-box">
-                <i class="bi bi-journal-richtext"></i>
-                <span
-                  data-purecounter-start="0"
-                  data-purecounter-end="521"
-                  data-purecounter-duration="1"
-                  class="purecounter"
-                ></span>
-                <p>Projects</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-flex align-items-center"
-              data-aos="fade-up"
-              data-aos-delay="300"
-            >
-              <div class="counter-box">
-                <i class="bi bi-headset"></i>
-                <span
-                  data-purecounter-start="0"
-                  data-purecounter-end="1463"
-                  data-purecounter-duration="1"
-                  class="purecounter"
-                ></span>
-                <p>Hours Of Support</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-flex align-items-center"
-              data-aos="fade-up"
-              data-aos-delay="400"
-            >
-              <div class="counter-box">
-                <i class="bi bi-people"></i>
-                <span
-                  data-purecounter-start="0"
-                  data-purecounter-end="15"
-                  data-purecounter-duration="1"
-                  class="purecounter"
-                ></span>
-                <p>Hard Workers</p>
-              </div>
             </div>
           </div>
         </div>
@@ -736,7 +678,7 @@
                   <h3>Full Stack Web Development</h3>
                   <p>
                     Develop integrated web solutions from the front-end
-                    (Angular/React) to the back-end (ASP.NET Core C#) and
+                    (Angular) to the back-end (ASP.NET Core C#) and
                     database design (SQL Server).
                   </p>
                 </div>
@@ -751,7 +693,7 @@
                   <h3>Backend Development & APIs</h3>
                   <p>
                     Build strong and secure Application Programming Interfaces
-                    (APIs) using .NET Core, applying SOLID principles and Clean
+                    (APIs) using .NET Core Web API, applying SOLID principles and Clean
                     Architecture.
                   </p>
                 </div>
@@ -803,6 +745,41 @@
         <div class="container" data-aos="fade-up" data-aos-delay="100">
           <div class="row gy-4">
             <div class="col-lg-5">
+              <div class="info-box" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="mb-5">Contact Info</h3>
+
+                <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                  <div class="icon-box">
+                    <i class="bi bi-geo-alt"></i>
+                  </div>
+                  <div class="content">
+                    <h4>Location</h4>
+                    <p>cairo, Egypt</p>
+                  </div>
+                </div>
+
+                <div class="info-item" data-aos="fade-up" data-aos-delay="400">
+                  <div class="icon-box">
+                    <i class="bi bi-telephone"></i>
+                  </div>
+                  <div class="content">
+                    <h4>Phone Number</h4>
+                    <p>+20 109 011 6894</p>
+                  </div>
+                </div>
+
+                <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                  <div class="icon-box">
+                    <i class="bi bi-envelope"></i>
+                  </div>
+                  <div class="content">
+                    <h4>Email Address</h4>
+                    <p>abdellateef113@gmail.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- <div class="col-lg-5">
               <div class="info-container">
                 <div class="info-item" data-aos="fade-up" data-aos-delay="200">
                   <div class="icon-box">
@@ -834,7 +811,7 @@
                   </div>
                 </div>
               </div>
-            </div>
+            </div> -->
 
             <div class="col-lg-7">
               <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
@@ -892,68 +869,27 @@
                       >
                         Your message has been sent. Thank you!
                       </div>
-                      <button type="submit" class="btn">Send Message</button>
+                      <!-- <button type="submit" class="btn">Send Message</button> -->
+                       <div class="col-md-12 text-center">
+  <button 
+    type="submit" 
+    class="btn"
+    style="
+      border: 2px solid #1387C1; 
+border-radius: 25px;      background-color: transparent; 
+      color: #1387C1;               
+      padding: 10px 30px;           
+      border-radius: 4px;           
+      font-size: 16px;              
+      cursor: pointer;              
+    "
+  >
+    Send Message
+  </button>
+</div>
                     </div>
                   </div>
                 </form>
-
-                <!-- <form id="contact-form" method="post"> -->
-                <!-- <form
-                  action="https://formspree.io/f/mqajkrzk"
-                  method="POST"
-                  class="php-email-form"
-                >
-                  <div class="row gy-4">
-                    <div class="col-md-6">
-                      <input
-                        type="text"
-                        name="name"
-                        class="form-control"
-                        placeholder="Your Name"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-6">
-                      <input
-                        type="email"
-                        name="email"
-                        class="form-control"
-                        placeholder="Your Email"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-12">
-                      <input
-                        type="text"
-                        name="subject"
-                        class="form-control"
-                        placeholder="Subject"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-12">
-                      <textarea
-                        class="form-control"
-                        name="message"
-                        rows="6"
-                        placeholder="Message"
-                        required
-                      ></textarea>
-                    </div>
-                    <input
-                      type="hidden"
-                      name="_next"
-                      value="http://127.0.0.1:5500/#contact"
-                    />
-                    <div class="col-md-12 text-center">
-                      <div class="loading">Loading</div>
-                      <div class="sent-message">
-                        Your message has been sent. Thank you!
-                      </div>
-                      <button class="btn" type="submit">Send Message</button>
-                    </div>
-                  </div>
-                </form> -->
               </div>
             </div>
           </div>
@@ -971,15 +907,6 @@
             <strong class="px-1 sitename">Abdellateef Eid</strong>
             <span>All Rights Reserved</span>
           </p>
-        </div>
-        <div class="social-links d-flex justify-content-center">
-          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-        </div>
-        <div class="credits">
-          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
         </div>
       </div>
     </footer>
@@ -1047,5 +974,60 @@
     <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 
     <script src="assets/js/main.js"></script>
+
+    <script>
+      function activateNavLinks(offset = 0) {
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll("#navmenu a[href^='#']");
+
+        let currentSectionId = "";
+        const scrollPosition = window.scrollY + offset + 1;
+
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+
+          if (
+            scrollPosition >= sectionTop &&
+            scrollPosition < sectionTop + sectionHeight
+          ) {
+            currentSectionId = section.id;
+          }
+        });
+
+        navLinks.forEach((link) => {
+          const sectionId = link.getAttribute("href").substring(1);
+
+          if (sectionId === currentSectionId) {
+            link.classList.add("active");
+          } else {
+            link.classList.remove("active");
+          }
+        });
+
+        if (currentSectionId === "hero" || window.scrollY === 0) {
+          document
+            .querySelector('#navmenu a[href="#hero"]')
+            .classList.add("active");
+        }
+      }
+
+      window.addEventListener("load", () => {
+        activateNavLinks(120);
+      });
+
+      document.addEventListener("scroll", () => {
+        activateNavLinks(120);
+      });
+
+      document.querySelectorAll('#navmenu a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          document.querySelectorAll('#navmenu a[href^="#"]').forEach((link) => {
+            link.classList.remove("active");
+          });
+          this.classList.add("active");
+        });
+      });
+    </script>
   </body>
 </html>
